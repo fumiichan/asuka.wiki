@@ -18,3 +18,5 @@ asuka --help
 ```
 
 If it is, then congratulations! 🎉🎉 You are ready.
+
+Hold up, not yet! See this [section](https://github.com/fumiichan/asuka/wiki/Usages#cookie-command) to configure your cookies! Otherwise your requests will fail.
