@@ -29,7 +29,7 @@ Supported options for `get` are:
   -o, --output      Destination path for gallery download
 ```
 
-In this command, `--input` is required, you are only allowed to put numeric gallery IDs. Full URL is not supported and unnecessary.
+In this command, `--input` is required, you are only allowed to put list of numeric gallery IDs. Full URL is not supported and unnecessary.
 
 #### Examples:
 
@@ -38,6 +38,14 @@ Perform a metadata view only (no download):
 ```
 asuka get -i 1 -r
 ```
+
+Perform a download with multiple galleries:
+
+```
+asuka get -i 1 2 3 4 5 6 7 8 9
+```
+
+The difference between `series` and `get` is that get command does not group downloads together into single folder while series does.
 
 Download a gallery with compressing to cbz:
 
@@ -243,10 +251,11 @@ In this command, you can specify set values by specifying `--set` option first w
 
 #### Configuration Default Values
 
-| Key                | Default Value | Supported Values | Description                                         |
-|--------------------|---------------|------------------|-----------------------------------------------------|
-| `color.theme`      | `dark`        | `light`, `dark`  | Change text color according to theme.               |
-| `layout.tachiyomi` | `yes`         | `yes`, `no`      | Use tachiyomi local folder layout in every download |
+| Key                | Default Value | Supported Values              | Description                                         |
+|--------------------|---------------|-------------------------------|-----------------------------------------------------|
+| `color.theme`      | `dark`        | `light`, `dark`               | Change text color according to theme.               |
+| `layout.tachiyomi` | `yes`         | `yes`, `no`                   | Use tachiyomi local folder layout in every download |
+| `tui.progress`.    | `progress`    | `progress`, `text`, `stealth` | Change progress indicator during downloads          |
 
 ### `cookie` command
 
